@@ -7,11 +7,15 @@
     <meta name="description" content="책상 위 컴퓨터 속으로 들어가 네트워크와 탐색 알고리즘을 직접 판단하며 배우는 고등학교 정보 웹콘텐츠" />
     <title>컴퓨터 속으로</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/index-BI0WWFhm.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/progress-Y-dcSk48.js">
-    <link rel="modulepreload" crossorigin href="./assets/three.core-DDQpcK1Q.js">
-    <link rel="modulepreload" crossorigin href="./assets/tween-rHZAtmz8.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CZyHzby0.css">
+    <!-- 첫 로딩 표시(2026-11-13 리뷰 6번: 1~3초 동안 짙은 남색 빈 화면만 보였다). 앱 CSS보다 먼저 보여야 해서 여기 둔다.
+         움직이지 않는 글뿐이라 동작 줄이기와 관계없다. 첫 화면이 뜨면 main.ts가 지운다. 색은 styles.css --c-fade와 같다 -->
+    <style>#boot{z-index:55;color:#c9d2e6;pointer-events:none;background:#0f1424;flex-direction:column;justify-content:center;align-items:center;gap:10px;margin:0;font-family:Pretendard,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,system-ui,sans-serif;display:flex;position:fixed;inset:0}#boot b{color:#fff;letter-spacing:.02em;font-size:1.375rem}#boot span{font-size:.95rem}</style>
+    <noscript><style>#boot{display:none}</style></noscript>
+    <script type="module" crossorigin src="./assets/index-DIycgRDO.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/progress-CZCuSc_i.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.core-Dmq3dWdB.js">
+    <link rel="modulepreload" crossorigin href="./assets/tween-BwjxIKjv.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-wnoERHtD.css">
   </head>
   <body>
     <div id="stage"></div>
@@ -23,6 +27,7 @@
       <main id="scene-root" tabindex="-1" aria-label="장면"></main>
     </div>
     <div id="fade" data-active style="opacity: 1" aria-hidden="true"></div>
+    <div id="boot" role="status"><b>컴퓨터 속으로</b><span>불러오는 중…</span></div>
     <div id="transition-ui"></div>
     <div id="toast-region" aria-live="polite"></div>
     <noscript>

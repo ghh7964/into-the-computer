@@ -1,0 +1,1 @@
+import{t as e}from"./home-B6PdwGUS.js";import{t}from"./shell-DZnoJlE4.js";var n=t({id:`network-build`,layer:[`책상`,`네트워크`,`배치 게임`],game:e});export{n as default};
